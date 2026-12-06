@@ -24,7 +24,7 @@ h1{font-size:clamp(32px,5vw,52px);margin:0 0 16px} h2{font-size:30px;margin:0 0 
 .ventajas p{margin:0;font-size:15px}
 .pasos{padding:0 0 56px} .pasos ol{list-style:none;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
 .pasos p{margin:0;font-size:15px} .intro{max-width:760px}
-.captura{margin:0;aspect-ratio:16/10;border-radius:10px;display:grid;place-items:center;font:13px "IBM Plex Mono"}
+.captura{margin:0 0 12px;display:grid;gap:8px}.captura img{border-radius:8px;border:1px solid #2b4260}
 .tarjetas{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;padding:0 0 56px}
 .tarjetas article{padding:24px;border-radius:16px} .tarjetas h2{font-size:22px}
 .botones{display:flex;flex-wrap:wrap;gap:10px}
@@ -45,7 +45,6 @@ a{color:#ffb547}
 .portada-imagen{margin:0;padding:14px;border-radius:28px;background:#0d0f12;border:2px solid #2a2f36;box-shadow:0 30px 80px rgba(0,0,0,.6),0 0 0 6px #171b21}
 .portada-imagen img{border-radius:12px}
 .ventajas>div{padding:18px;border-radius:14px;background:#0e1823;border:1px solid #21324a}
-.captura{background:#0e1823;border:1px dashed #2b4260;color:#8a9bb0}
 .tarjetas article{background:#0e1823;border:1px solid #21324a}
 details{border-bottom:1px solid #21324a}
 .pie{border-top:1px solid #21324a;color:#8a9bb0}

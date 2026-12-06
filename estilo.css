@@ -51,3 +51,4 @@ details{border-bottom:1px solid #21324a}
 .pie{border-top:1px solid #21324a;color:#8a9bb0}
 .pronto{font-size:14px;color:#ffb547;margin:12px 0 0}
 .pasos li{padding:18px;border-radius:14px;background:#0e1823;border:1px solid #21324a}
+.qr-caja{display:flex;gap:16px;align-items:center}.qr{width:150px;height:150px;border-radius:10px;flex:none}

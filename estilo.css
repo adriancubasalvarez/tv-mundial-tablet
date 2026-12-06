@@ -17,6 +17,7 @@ h1{font-size:clamp(32px,5vw,52px);margin:0 0 16px} h2{font-size:30px;margin:0 0 
 .boton{display:inline-block;padding:15px 26px;border-radius:12px;font:600 18px "IBM Plex Sans";text-decoration:none}
 .boton.secundario{font-size:15px;padding:11px 18px}
 .nota{font-size:13px;opacity:.75}
+.manual-pdf{margin-top:14px;padding:12px 16px;border:1px solid rgba(255,255,255,.12);border-radius:10px}
 .descarga.solo-otros{display:flex;flex-direction:column;gap:14px;align-items:flex-start}
 .solo-otros p{margin:0}
 .direccion{flex:none;padding:14px 16px;border-radius:10px;background:#14212f;border:1px solid #2b4260;font:15px/1.5 "IBM Plex Mono",monospace;color:#ffb547}

@@ -1,0 +1,53 @@
+/* Web de TV Mundial Tablet · diseño A "como la app" (elegido por Adrián el 06/12/2026): fondo oscuro, ámbar, captura en un marco de tablet */
+/* Idioma, tablet o no, maqueta */
+html[data-l=es] [lang=en], html[data-l=en] [lang=es]{display:none !important}
+html.es-tablet .solo-otros, html.no-tablet .solo-tablet{display:none}
+*{box-sizing:border-box} img{max-width:100%;height:auto;display:block}
+body{margin:0;font:16px/1.55 "IBM Plex Sans",system-ui,sans-serif}
+main,.cab,.pie{max-width:1120px;margin:0 auto;padding:0 24px}
+.cab{display:flex;align-items:center;justify-content:space-between;padding-top:18px;padding-bottom:18px}
+.marca{display:flex;align-items:center;gap:10px;text-decoration:none;font:800 22px "Archivo",sans-serif;letter-spacing:.5px}
+.marca small{font:600 14px "IBM Plex Sans";letter-spacing:0;margin-left:4px;opacity:.75}
+.idiomas button{font:600 13px "IBM Plex Mono",monospace;border:0;background:none;padding:6px 8px;cursor:pointer;opacity:.6}
+html[data-l=es] [data-idioma=es], html[data-l=en] [data-idioma=en]{opacity:1;text-decoration:underline}
+h1,h2,h3{font-family:"Archivo",sans-serif;line-height:1.15}
+h1{font-size:clamp(32px,5vw,52px);margin:0 0 16px} h2{font-size:30px;margin:0 0 14px} h3{font-size:18px;margin:10px 0 6px}
+.portada{display:grid;grid-template-columns:1fr 1.15fr;gap:40px;align-items:center;padding:36px 0 56px}
+.entradilla{font-size:19px;margin:0 0 26px}
+.boton{display:inline-block;padding:15px 26px;border-radius:12px;font:600 18px "IBM Plex Sans";text-decoration:none}
+.boton.secundario{font-size:15px;padding:11px 18px}
+.nota{font-size:13px;opacity:.75}
+.descarga.solo-otros{display:flex;flex-direction:column;gap:14px;align-items:flex-start}
+.solo-otros p{margin:0}
+.direccion{flex:none;padding:14px 16px;border-radius:10px;background:#14212f;border:1px solid #2b4260;font:15px/1.5 "IBM Plex Mono",monospace;color:#ffb547}
+.ventajas{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;padding:8px 0 56px}
+.ventajas p{margin:0;font-size:15px}
+.pasos{padding:0 0 56px} .pasos ol{list-style:none;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.pasos p{margin:0;font-size:15px} .intro{max-width:760px}
+.captura{margin:0;aspect-ratio:16/10;border-radius:10px;display:grid;place-items:center;font:13px "IBM Plex Mono"}
+.tarjetas{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;padding:0 0 56px}
+.tarjetas article{padding:24px;border-radius:16px} .tarjetas h2{font-size:22px}
+.botones{display:flex;flex-wrap:wrap;gap:10px}
+.pendiente{position:relative} .pendiente::after{content:"pendiente";position:absolute;top:-8px;right:-6px;font:10px "IBM Plex Mono";padding:1px 5px;border-radius:4px;background:#c0392b;color:#fff}
+.preguntas{padding:0 0 56px;max-width:820px}
+details{padding:14px 0} summary{cursor:pointer;font-weight:600;font-size:17px} details p{margin:10px 0 0}
+.pie{padding-top:26px;padding-bottom:40px}
+@media (max-width:860px){
+  .portada{grid-template-columns:1fr} .ventajas{grid-template-columns:1fr 1fr} .pasos ol,.tarjetas{grid-template-columns:1fr}
+}
+body{background:radial-gradient(1200px 600px at 75% -10%,#13263a 0,transparent 60%),#070d14;color:#e6edf5}
+a{color:#ffb547}
+.marca{color:#e6edf5} .marca b{color:#ffb547;font-weight:800}
+.idiomas button{color:#e6edf5}
+.entradilla,.ventajas p,.pasos p,.tarjetas p{color:#b7c4d4}
+.boton{background:#ffb547;color:#1a1206;box-shadow:0 8px 30px rgba(255,181,71,.25)}
+.boton.secundario{background:#14212f;color:#ffb547;border:1px solid #2b4260;box-shadow:none}
+.portada-imagen{margin:0;padding:14px;border-radius:28px;background:#0d0f12;border:2px solid #2a2f36;box-shadow:0 30px 80px rgba(0,0,0,.6),0 0 0 6px #171b21}
+.portada-imagen img{border-radius:12px}
+.ventajas>div{padding:18px;border-radius:14px;background:#0e1823;border:1px solid #21324a}
+.captura{background:#0e1823;border:1px dashed #2b4260;color:#8a9bb0}
+.tarjetas article{background:#0e1823;border:1px solid #21324a}
+details{border-bottom:1px solid #21324a}
+.pie{border-top:1px solid #21324a;color:#8a9bb0}
+.pronto{font-size:14px;color:#ffb547;margin:12px 0 0}
+.pasos li{padding:18px;border-radius:14px;background:#0e1823;border:1px solid #21324a}

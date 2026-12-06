@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="es" data-l="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TV Mundial Tablet</title>
+<meta name="description" content="La televisión de todo el mundo en un globo, para tu tablet Android. Gratis, sin cuentas y sin anuncios.">
+<link rel="icon" href="img/icono.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;800&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono&display=swap">
+<link rel="stylesheet" href="estilo.css">
+<script>
+  // Idioma: el guardado, si no el del navegador (español si lo es, si no inglés)
+  (function () {
+    var l = localStorage.getItem('tvm-web-idioma') || ((navigator.language || 'en').slice(0, 2) === 'es' ? 'es' : 'en');
+    document.documentElement.setAttribute('data-l', l); document.documentElement.lang = l;
+  })();
+</script>
+</head>
+<body>
+<header class="cab">
+  <a class="marca" href="#"><img src="img/icono.png" alt="" width="40" height="40"><span>TV <b>MUNDIAL</b> <small>Tablet</small></span></a>
+  <nav class="idiomas"><button type="button" data-idioma="es">ES</button><button type="button" data-idioma="en">EN</button></nav>
+</header>
+
+<main>
+  <!-- PORTADA -->
+  <section class="portada">
+    <div class="portada-texto">
+      <h1><span lang="es">La televisión de todo el mundo, en un globo</span><span lang="en">TV from all over the world, on a globe</span></h1>
+      <p class="entradilla">
+        <span lang="es">Gira el globo, toca un país y mira sus canales en directo. Más de 10.000 canales que emiten en abierto por Internet, de más de 180 países. Gratis, sin cuentas y sin anuncios.</span>
+        <span lang="en">Spin the globe, tap a country and watch its channels live. Over 10,000 channels that stream openly on the Internet, from more than 180 countries. Free, no accounts and no ads.</span>
+      </p>
+
+      <div class="descarga solo-tablet">
+        <a class="boton" id="descargar" href="https://github.com/adriancubasalvarez/tv-mundial-tablet/releases/latest/download/TV-Mundial-Tablet.apk">
+          <span lang="es">Descargar TV Mundial Tablet</span><span lang="en">Download TV Mundial Tablet</span>
+        </a>
+        <p class="nota"><span lang="es">Versión</span><span lang="en">Version</span> <span class="version">…</span> · 7 MB · Android 7+ · <a href="#instalar"><span lang="es">Cómo se instala</span><span lang="en">How to install</span></a></p>
+      </div>
+      <div class="descarga solo-otros">
+        <div class="direccion">adriancubasalvarez.github.io/<br>tv-mundial-tablet</div>
+        <p>
+          <span lang="es"><b>Abre esta página en tu tablet Android</b>: escribe esta dirección en su navegador. TV Mundial Tablet no funciona en móviles ni en teles.</span>
+          <span lang="en"><b>Open this page on your Android tablet</b>: type this address into its browser. TV Mundial Tablet does not work on phones or TVs.</span>
+          <br><a href="https://github.com/adriancubasalvarez/tv-mundial-tablet/releases/latest/download/TV-Mundial-Tablet.apk"><span lang="es">Descargar la APK de todas formas</span><span lang="en">Download the APK anyway</span></a> · <span class="nota"><span lang="es">versión</span><span lang="en">version</span> <span class="version">…</span></span>
+        </p>
+      </div>
+    </div>
+    <figure class="portada-imagen"><img src="img/captura-globo.png" alt="TV Mundial Tablet" width="1280" height="800"></figure>
+  </section>
+
+  <!-- QUÉ HACE -->
+  <section class="ventajas">
+    <div><h3>🌍 <span lang="es">Toca un país</span><span lang="en">Tap a country</span></h3><p lang="es">El globo gira con el dedo; al tocar un país empieza su primer canal.</p><p lang="en">Spin the globe with your finger; tap a country and its first channel starts.</p></div>
+    <div><h3>🎤 <span lang="es">Pídelo con la voz</span><span lang="en">Ask with your voice</span></h3><p lang="es">«Francia», «France 24», «noticias de México»…</p><p lang="en">"France", "France 24", "channels from Mexico"…</p></div>
+    <div><h3>★ <span lang="es">Tus favoritos</span><span lang="en">Your favourites</span></h3><p lang="es">Guarda tus canales y vuelve a ellos con un toque.</p><p lang="en">Save your channels and get back to them with one tap.</p></div>
+    <div><h3>🗣 <span lang="es">Idiomas y subtítulos</span><span lang="en">Languages and subtitles</span></h3><p lang="es">Filtra por idioma y elige audio y subtítulos cuando el canal los tiene.</p><p lang="en">Filter by language and pick audio and subtitles when the channel has them.</p></div>
+  </section>
+
+  <!-- INSTALAR -->
+  <section id="instalar" class="pasos">
+    <h2><span lang="es">Cómo se instala</span><span lang="en">How to install</span></h2>
+    <p class="intro" lang="es">TV Mundial Tablet no está en Google Play: se instala desde aquí. Android te pedirá permiso tres veces; es normal con las apps que no vienen de la tienda.</p>
+    <p class="intro" lang="en">TV Mundial Tablet is not on Google Play: you install it from here. Android will ask for permission three times; that is normal for apps that don't come from the store.</p>
+    <ol>
+      <li><h3><span lang="es">1. Descarga</span><span lang="en">1. Download</span></h3><p lang="es">Pulsa <b>Descargar</b>. Si Chrome avisa de que el archivo puede ser dañino, pulsa <b>Descargar de todas formas</b>.</p><p lang="en">Tap <b>Download</b>. If Chrome warns that the file may be harmful, tap <b>Download anyway</b>.</p></li>
+      <li><h3><span lang="es">2. Permite instalar</span><span lang="en">2. Allow installing</span></h3><p lang="es">Abre el archivo. La primera vez, Android pide permiso: <b>Ajustes</b> → activa <b>Permitir de esta fuente</b> → vuelve atrás.</p><p lang="en">Open the file. The first time, Android asks for permission: <b>Settings</b> → turn on <b>Allow from this source</b> → go back.</p></li>
+      <li><h3><span lang="es">3. Instala</span><span lang="en">3. Install</span></h3><p lang="es">Pulsa <b>Instalar</b>. Si Play Protect dice que no conoce la app, pulsa <b>Más detalles</b> → <b>Instalar de todas formas</b>.</p><p lang="en">Tap <b>Install</b>. If Play Protect says it doesn't know the app, tap <b>More details</b> → <b>Install anyway</b>.</p></li>
+    </ol>
+    <p class="nota" lang="es">Las versiones nuevas se anuncian dentro de la app (en «Acerca de»). Se instalan igual, encima de la anterior: no se pierden tus favoritos.</p>
+    <p class="nota" lang="en">New versions are announced inside the app (in "About"). Install them the same way, over the old one: your favourites are kept.</p>
+  </section>
+
+  <!-- TABLET RECOMENDADA -->
+  <section id="tablet" class="tarjetas">
+    <article>
+      <h2><span lang="es">Tablet recomendada</span><span lang="en">Recommended tablet</span></h2>
+      <p lang="es"><b>Alexa Tablet 8</b> (8,7", 4 GB). Es la que usamos para probar TV Mundial y la que encaja en la carcasa. Funciona también en otras tablets Android de 7" o más, pero sin garantía: puede ir lenta o verse mal.</p>
+      <p lang="en"><b>Alexa Tablet 8</b> (8.7", 4 GB). It's the one we test TV Mundial on, and the one that fits the case. It also works on other Android tablets of 7" or more, with no guarantee: it may be slow or not look right.</p>
+    </article>
+    <article>
+      <h2><span lang="es">Carcasa de tele retro</span><span lang="en">Retro TV case</span></h2>
+      <p lang="es">Convierte la tablet en una pequeña tele antigua con una carcasa impresa en 3D. Opcional: la app es gratis con o sin ella.</p>
+      <p lang="en">Turn the tablet into a little vintage TV with a 3D-printed case. Optional: the app is free with or without it.</p>
+      <p class="pronto"><span lang="es">Próximamente: básica gratis en Instructables y premium en Cults3D.</span><span lang="en">Coming soon: free basic version on Instructables and premium on Cults3D.</span></p>
+    </article>
+    <article>
+      <h2><span lang="es">Apoya el proyecto</span><span lang="en">Support the project</span></h2>
+      <p lang="es">TV Mundial es gratis. Si te gusta, puedes apoyar el desarrollo de la app y de la carcasa. Los canales son de terceros: no se paga por ellos.</p>
+      <p lang="en">TV Mundial is free. If you like it, you can support the development of the app and the case. The channels belong to third parties: nobody pays for them.</p>
+      <p class="pronto"><span lang="es">Próximamente: ☕ Buy Me a Coffee.</span><span lang="en">Coming soon: ☕ Buy Me a Coffee.</span></p>
+    </article>
+  </section>
+
+  <!-- PREGUNTAS -->
+  <section id="preguntas" class="preguntas">
+    <h2><span lang="es">Preguntas frecuentes</span><span lang="en">FAQ</span></h2>
+    <details><summary><span lang="es">¿De dónde salen los canales?</span><span lang="en">Where do the channels come from?</span></summary>
+      <p lang="es">De <a href="https://github.com/iptv-org/iptv">iptv-org</a>, una lista comunitaria de canales que emiten en abierto por Internet. TV Mundial no aloja ni retransmite ningún canal: cada uno se ve directamente desde su origen.</p>
+      <p lang="en">From <a href="https://github.com/iptv-org/iptv">iptv-org</a>, a community list of channels that stream openly on the Internet. TV Mundial does not host or rebroadcast any channel: each one plays straight from its source.</p></details>
+    <details><summary><span lang="es">¿Por qué no funciona un canal?</span><span lang="en">Why doesn't a channel work?</span></summary>
+      <p lang="es">Algunos solo emiten para su país (geobloqueo) o dejan de emitir. La app los marca y los pone al final; con «Ocultar los que no funcionan» desaparecen.</p>
+      <p lang="en">Some only stream to their own country (geo-blocking) or stop streaming. The app labels them and moves them to the end; "Hide the ones that don't work" removes them.</p></details>
+    <details><summary><span lang="es">¿Funciona en mi móvil o en mi tele?</span><span lang="en">Does it work on my phone or TV?</span></summary>
+      <p lang="es">No. Está pensada para tablets: en móviles y teles no se abre.</p>
+      <p lang="en">No. It's designed for tablets: it won't open on phones or TVs.</p></details>
+    <details><summary><span lang="es">¿Recoge mis datos?</span><span lang="en">Does it collect my data?</span></summary>
+      <p lang="es">No. No hay cuentas, ni anuncios, ni estadísticas. Tus favoritos y ajustes se quedan en la tablet.</p>
+      <p lang="en">No. There are no accounts, ads or analytics. Your favourites and settings stay on the tablet.</p></details>
+  </section>
+</main>
+
+<footer class="pie">
+  <p><span lang="es">Por</span><span lang="en">By</span> Adrián Cubas · <a href="https://www.youtube.com/@AdrianCubas1980">YouTube @AdrianCubas1980</a></p>
+  <p class="nota" lang="es"><b>Privacidad:</b> esta web no usa cookies ni estadísticas (GitHub, que la aloja, guarda registros técnicos como cualquier servidor). La app solo descarga la lista de canales de iptv-org y, una vez al día, el número de la última versión.</p>
+  <p class="nota" lang="en"><b>Privacy:</b> this site uses no cookies or analytics (GitHub, which hosts it, keeps technical logs like any server). The app only downloads the iptv-org channel list and, once a day, the latest version number.</p>
+</footer>
+
+<script>
+  // Idioma elegido
+  document.querySelectorAll('[data-idioma]').forEach(function (b) {
+    b.addEventListener('click', function () {
+      var l = b.getAttribute('data-idioma'); localStorage.setItem('tvm-web-idioma', l);
+      document.documentElement.setAttribute('data-l', l); document.documentElement.lang = l;
+    });
+  });
+  // Tablet Android (Android sin "Mobile" en el agente): botón de descarga; si no, el QR. ?tablet=1 para probar
+  var ua = navigator.userAgent, q = new URLSearchParams(location.search);
+  var tablet = q.has('tablet') ? q.get('tablet') === '1' : (/Android/i.test(ua) && !/Mobile/i.test(ua));
+  document.documentElement.classList.add(tablet ? 'es-tablet' : 'no-tablet');
+  // Número de la última versión (el mismo archivo que consulta la app)
+  fetch('version.json', { cache: 'no-cache' }).then(function (r) { return r.json(); }).then(function (j) {
+    document.querySelectorAll('.version').forEach(function (e) { e.textContent = j.version; });
+  }).catch(function () {});
+</script>
+</body>
+</html>
